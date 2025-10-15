@@ -577,8 +577,8 @@ if __name__ == "__main__":
        
     )
     
-    total_price=sim.run_simulation()
-    print("total_price:",total_price)
+    total_cost=sim.run_simulation()
+    print("Total Cost:",total_cost)
 
     # # Multiple runs
     # pod_cpus=[0.1,0.5,1,2,3,4]
@@ -610,5 +610,5 @@ if __name__ == "__main__":
     #                 scale=scale
     #             )
                 
-    #             total_price=sim.run_simulation()
-    #             print(pod_cpu,",",pod_memory,",",resource_weights["cpu"],",",resource_weights["memory"],",",total_price)
+    #             total_cost=sim.run_simulation()
+    #             print(pod_cpu,",",pod_memory,",",resource_weights["cpu"],",",resource_weights["memory"],",",total_cost)
