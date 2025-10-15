@@ -23,8 +23,6 @@ NORMAL_DISTRIBUTION = "NORMAL"
 RANDOM="RANDOM"
 MAX_SCORE = 10
 
-logging.basicConfig(level=logging.INFO)
-
 class Pod:
     """Represents a Kubernetes pod (currently unused in simulation)."""
     
